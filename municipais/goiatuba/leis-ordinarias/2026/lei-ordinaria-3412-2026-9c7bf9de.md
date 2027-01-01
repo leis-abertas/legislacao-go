@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N.º 3.412/26 DE 14 DE OUTUBRO DE 2026
 
 LEI MUNICIPAL N.º 3.412/26 DE 14 DE OUTUBRO DE 2026
-―Institui a Política Municipal de Alfabetização e
+“Institui a Política Municipal de Alfabetização e
 Letramento — AlfaMais no Município de
-GOIATUBA e dá outras providências.‖
+GOIATUBA e dá outras providências.”
 O PREFEITO MUNICIPAL DE GOIATUBA, Estado de Goiás, no
 uso das atribuições que lhe são conferidas pela Lei Orgânica do
 Município, faz saber que a Câmara Municipal APROVOU e ele

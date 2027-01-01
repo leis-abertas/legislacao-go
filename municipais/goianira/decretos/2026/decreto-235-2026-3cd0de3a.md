@@ -51,7 +51,7 @@ Titular: Jessika Maria Pereira Valadão
 Suplente: Naiara Vilma Gomes Silva
 III – CONSELHOS E INSTÂNCIAS DE CONTROLE SOCIAL
 Conselho de Acompanhamento e Controle Social CACS-Fundeb
-Titular: Joana D‘arc Nunes Galvão Valpaços
+Titular: Joana D’arc Nunes Galvão Valpaços
 Suplente: Wesley Brito Magalhães
 Conselho de Alimentação Escolar (CAE)
 Titular: Rosana Barbosa de Oliveira
